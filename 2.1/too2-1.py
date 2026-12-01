@@ -82,7 +82,7 @@ print(f"""---- ÜLESANNE [17]: POES -----\n\n---MEIE KATALOOG:------------------
 """)
 
 try:
-    piim_soov = input(f"[{piim_str.capitalize()}: {str(piim_hind)} €]" OSTA?\n[Y/N]: ").lower()
+    piim_soov = input(f"[{piim_str.capitalize()}: {str(piim_hind)} €] OSTA?\n[Y/N]: ").lower()
     # Check against existing possible choices and if it's not one then just call ValueError
     if piim_soov not in choices_variant:
         raise ValueError
@@ -107,7 +107,7 @@ try:
             program_part = "null"
             raise ValueError
     
-    sai_soov = input(f"[{sai_str.capitalize()}: {str(sai_hind)} €]" OSTA?\n[Y/N]: ").lower()
+    sai_soov = input(f"[{sai_str.capitalize()}: {str(sai_hind)} €] OSTA?\n[Y/N]: ").lower()
     # Check against existing possible choices and if it's not one then just call ValueError
     if sai_soov not in choices_variant:
         raise ValueError
@@ -157,7 +157,7 @@ try:
             program_part = "null"
             raise ValueError
 
-    porgand_soov = input(f"[{porgand_str.capitalize()}: {str(porgand_hind)} €]" OSTA?\n[Y/N]: ").lower()
+    porgand_soov = input(f"[{porgand_str.capitalize()}: {str(porgand_hind)} €] OSTA?\n[Y/N]: ").lower()
     # Check against existing possible choices and if it's not one then just call ValueError
     if porgand_soov not in choices_variant:
         raise ValueError
